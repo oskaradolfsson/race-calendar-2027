@@ -1,5 +1,7 @@
 # Race calendar 2027 (Sweden, the Nordics and big races abroad)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24463913.svg)](https://doi.org/10.5281/zenodo.24463913)
+
 266 races with a fixed date in 2027: running, trail, skiing, cycling, swimming, triathlon, HYROX and obstacle races.
 Most are in Sweden; the rest are Nordic races and large races abroad that Swedes travel to.
 
@@ -25,3 +27,7 @@ Always check the organiser's page before you sign up or publish a date: races mo
 The data is refreshed when the site is rebuilt. Corrections: open an issue.
 
 Made by [Amble](https://amblecoach.com), an AI fitness coach that builds your training weeks back from race day.
+
+## Cite
+
+Archived on Zenodo with a DOI: https://doi.org/10.5281/zenodo.24463913
