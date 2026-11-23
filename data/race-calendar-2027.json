@@ -3,8 +3,8 @@
  "source": "https://amblecoach.com/data/race-calendar-2027/",
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "attribution": "Amble race calendar (amblecoach.com)",
- "generated": "2026-11-12",
- "count": 259,
+ "generated": "2026-11-23",
+ "count": 266,
  "races": [
   {
    "name": "Craft Ski Marathon",
@@ -62,7 +62,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.styrkelyft.se/event/sm-bankpress/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/sm-rm-bankpress-2027/"
   },
@@ -122,7 +122,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.styrkelyft.se/event/sm-klassisk-styrkelyft-ungdom-junior-2/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/sm-klassisk-styrkelyft-ungdom-junior-2027/"
   },
@@ -159,7 +159,7 @@
   {
    "name": "Indoor Triathlon SM",
    "sport": "triathlon",
-   "start_date": "2027-02-05",
+   "start_date": "2027-02-04",
    "end_date": "2027-02-05",
    "city": "Skövde",
    "county": "Västra Götalands län",
@@ -167,7 +167,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://mittlopp.se/anm/indoor-triathlon-SM2027",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/indoor-triathlon-sm-2027/"
   },
@@ -217,6 +217,21 @@
    "amble_page": "https://amblecoach.com/events/vastgotaloppet-skate-2027/"
   },
   {
+   "name": "Engelbrektsloppet 45",
+   "sport": "skiing",
+   "start_date": "2027-02-07",
+   "end_date": "2027-02-07",
+   "city": "Norberg",
+   "county": "Västmanlands län",
+   "country": "SE",
+   "distances": "45 km",
+   "longest_km": 45,
+   "official_url": "https://www.engelbrektsloppet.se/engelbrektsloppet-45",
+   "date_checked": "2026-11-23",
+   "date_confidence": "verified",
+   "amble_page": "https://amblecoach.com/events/engelbrektsloppet-45-2027/"
+  },
+  {
    "name": "Wadköpingsloppet",
    "sport": "skiing",
    "start_date": "2027-02-07",
@@ -245,6 +260,21 @@
    "date_checked": "2026-11-12",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/hyrox-basel-2027/"
+  },
+  {
+   "name": "Engelbrektsloppet 60",
+   "sport": "skiing",
+   "start_date": "2027-02-14",
+   "end_date": "2027-02-14",
+   "city": "Norberg",
+   "county": "Västmanlands län",
+   "country": "SE",
+   "distances": "60 km",
+   "longest_km": 60,
+   "official_url": "https://www.engelbrektsloppet.se/engelbrektsloppet-60",
+   "date_checked": "2026-11-23",
+   "date_confidence": "verified",
+   "amble_page": "https://amblecoach.com/events/engelbrektsloppet-60-2027/"
   },
   {
    "name": "Dafi HYROX Katowice",
@@ -362,7 +392,7 @@
    "distances": "30 km",
    "longest_km": 30,
    "official_url": "https://vasaloppet.se/skidor/vasaloppet-30/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vasaloppet-30-2027/"
   },
@@ -392,7 +422,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://vasaloppet.se/skidor/tjejvasan/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/tjejvasan-2027/"
   },
@@ -422,7 +452,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://vasaloppet.se/skidor/ungdomsvasan/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/ungdomsvasan-2027/"
   },
@@ -437,7 +467,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://vasaloppet.se/skidor/oppet-spar-sondag/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vasaloppet-oppet-spar-sondag-2027/"
   },
@@ -452,7 +482,7 @@
    "distances": "30 km",
    "longest_km": 30,
    "official_url": "https://vasaloppet.se/skidor/oppet-spar-mandag-30/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vasaloppet-oppet-spar-mandag-30-2027/"
   },
@@ -467,7 +497,7 @@
    "distances": "45 km",
    "longest_km": 45,
    "official_url": "https://vasaloppet.se/skidor/oppet-spar-mandag-45/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vasaloppet-oppet-spar-mandag-45-2027/"
   },
@@ -482,7 +512,7 @@
    "distances": "90 km",
    "longest_km": 90,
    "official_url": "https://vasaloppet.se/skidor/oppet-spar-mandag-90/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vasaloppet-oppet-spar-mandag-90-2027/"
   },
@@ -512,7 +542,7 @@
    "distances": "30 km",
    "longest_km": 30,
    "official_url": "https://vasaloppet.se/skidor/nattvasan-30/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/nattvasan-30-2027/"
   },
@@ -527,7 +557,7 @@
    "distances": "45 km",
    "longest_km": 45,
    "official_url": "https://vasaloppet.se/skidor/nattvasan-45/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/nattvasan-45-2027/"
   },
@@ -542,7 +572,7 @@
    "distances": "90 km",
    "longest_km": 90,
    "official_url": "https://vasaloppet.se/skidor/nattvasan-90/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/nattvasan-90-2027/"
   },
@@ -557,7 +587,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://vasaloppet.se/skidor/stafettvasan/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/stafettvasan-2027/"
   },
@@ -572,7 +602,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://vasaloppet.se/skidor/vasaloppet-10/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vasaloppet-10-2027/"
   },
@@ -587,7 +617,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.styrkelyft.se/event/em-klassisk-styrkelyft/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/em-klassisk-styrkelyft-2027/"
   },
@@ -617,7 +647,7 @@
    "distances": "90 km",
    "longest_km": 90,
    "official_url": "https://vasaloppet.se/skidor/vasaloppet/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vasaloppet-2027/"
   },
@@ -712,21 +742,6 @@
    "amble_page": "https://amblecoach.com/events/rm-utrustad-styrkelyft-ungdom-junior-senior-veteran-2027/"
   },
   {
-   "name": "Idre Classic",
-   "sport": "skiing",
-   "start_date": "2027-03-21",
-   "end_date": "2027-03-21",
-   "city": "Idre",
-   "county": "Dalarnas län",
-   "country": "SE",
-   "distances": "",
-   "longest_km": "",
-   "official_url": "https://idreclassic.se/",
-   "date_checked": "2026-11-12",
-   "date_confidence": "verified",
-   "amble_page": "https://amblecoach.com/events/idre-classic-2027/"
-  },
-  {
    "name": "BIOTHERM HYROX Copenhagen",
    "sport": "hyrox",
    "start_date": "2027-03-25",
@@ -782,9 +797,24 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://stockholmmarathon.se/premiarmilen/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/adidas-premiarmilen-2027/"
+  },
+  {
+   "name": "Idre Classic",
+   "sport": "skiing",
+   "start_date": "2027-04-03",
+   "end_date": "2027-04-03",
+   "city": "Idre",
+   "county": "Dalarnas län",
+   "country": "SE",
+   "distances": "",
+   "longest_km": "",
+   "official_url": "https://idreclassic.se/",
+   "date_checked": "2026-11-23",
+   "date_confidence": "verified",
+   "amble_page": "https://amblecoach.com/events/idre-classic-2027/"
   },
   {
    "name": "IRONMAN 70.3 Vilamoura-Algarve",
@@ -932,7 +962,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.styrkelyft.se/event/sm-klassisk-styrkelyft-veteran/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/sm-klassisk-styrkelyft-veteran-2027/"
   },
@@ -1022,7 +1052,7 @@
    "distances": "Half marathon",
    "longest_km": 21.1,
    "official_url": "https://stockholmmarathon.se/premiarhalvan/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/adidas-premiarhalvan-2027/"
   },
@@ -1124,10 +1154,10 @@
    "city": "Huskvarna",
    "county": "Jönköpings län",
    "country": "SE",
-   "distances": "12,3 km; 5,5 km",
-   "longest_km": 12.3,
+   "distances": "12,5 km; 5,5 km",
+   "longest_km": 12.5,
    "official_url": "http://www.landsjonrunt.se",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/landsjon-runt-2027/"
   },
@@ -1307,7 +1337,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/uddevalla/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-uddevalla-2027/"
   },
@@ -1322,7 +1352,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/halmstad/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-halmstad-2027/"
   },
@@ -1337,7 +1367,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/lidkoping/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-lidkoping-2027/"
   },
@@ -1367,7 +1397,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/helsingborg/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-helsingborg-2027/"
   },
@@ -1382,7 +1412,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/goteborg-2/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-goteborg-2027/"
   },
@@ -1457,7 +1487,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/malmo/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-malmo-2027/"
   },
@@ -1472,7 +1502,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/vaxjo/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-vaxjo-2027/"
   },
@@ -1487,7 +1517,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/kristianstad/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-kristianstad-2027/"
   },
@@ -1502,7 +1532,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/vanersborg/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-vanersborg-2027/"
   },
@@ -1517,7 +1547,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/karlskrona/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-karlskrona-2027/"
   },
@@ -1532,7 +1562,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/linkoping/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/blodomloppet-linkoping-2027/"
   },
@@ -1562,7 +1592,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/stockholm-2/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-stockholm-2027/"
   },
@@ -1607,7 +1637,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.toughest.se/en/obstacle-courses/malmo/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/toughest-malmo-2027/"
   },
@@ -1682,7 +1712,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/umea/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-umea-2027/"
   },
@@ -1697,7 +1727,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/varruset-ligh-uppsala/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-uppsala-2027/"
   },
@@ -1712,7 +1742,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/hudiksvall/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-hudiksvall-2027/"
   },
@@ -1727,7 +1757,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/vasteras/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-vasteras-2027/"
   },
@@ -1742,7 +1772,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/uppsala/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-uppsala-2027/"
   },
@@ -1757,7 +1787,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/gavle/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-gavle-2027/"
   },
@@ -1772,7 +1802,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/orebro/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-orebro-2027/"
   },
@@ -1787,7 +1817,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/karlstad/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/varruset-karlstad-2027/"
   },
@@ -1814,10 +1844,10 @@
    "city": "Örebro",
    "county": "Örebro län",
    "country": "SE",
-   "distances": "",
-   "longest_km": "",
+   "distances": "6 km; 10 km; 15 km; Half marathon",
+   "longest_km": 21.1,
    "official_url": "https://bluemountaintrail.run/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/blue-mountain-trailrun-2027/"
   },
@@ -1844,10 +1874,10 @@
    "city": "Hallstahammar",
    "county": "Västmanlands län",
    "country": "SE",
-   "distances": "",
+   "distances": "Supersprint; Sprint; Standard",
    "longest_km": "",
    "official_url": "https://mittlopp.se/anm/hallsta2027",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/hallsta-triathlon-2027/"
   },
@@ -1877,7 +1907,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/borlange/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-borlange-2027/"
   },
@@ -1892,7 +1922,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/jonkoping/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-jonkoping-2027/"
   },
@@ -1907,7 +1937,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/orebro/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-orebro-2027/"
   },
@@ -1922,7 +1952,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/stockholm/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/blodomloppet-stockholm-2027/"
   },
@@ -1937,7 +1967,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/norrkoping/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-norrkoping-2027/"
   },
@@ -1979,10 +2009,10 @@
    "city": "Stockholm",
    "county": "Stockholms län",
    "country": "SE",
-   "distances": "",
-   "longest_km": "",
+   "distances": "8 km; 4 km; 2 km",
+   "longest_km": 8,
    "official_url": "https://www.toughest.se/en/obstacle-courses/stockholm/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/toughest-stockholm-2027/"
   },
@@ -2057,7 +2087,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/goteborg/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-goteborg-2027/"
   },
@@ -2072,7 +2102,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/sundsvall/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-sundsvall-2027/"
   },
@@ -2087,7 +2117,7 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/ostersund/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-ostersund-2027/"
   },
@@ -2102,9 +2132,24 @@
    "distances": "5 km; 2,5 km",
    "longest_km": 5,
    "official_url": "https://varruset.se/lulea/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/varruset-lulea-2027/"
+  },
+  {
+   "name": "MTB-Vättern",
+   "sport": "cycling",
+   "start_date": "2027-06-11",
+   "end_date": "2027-06-11",
+   "city": "Motala",
+   "county": "Östergötlands län",
+   "country": "SE",
+   "distances": "25 km; 50 km",
+   "longest_km": 50,
+   "official_url": "https://www.vatternrundan.se/sv/lopp/mtb",
+   "date_checked": "2026-11-23",
+   "date_confidence": "verified",
+   "amble_page": "https://amblecoach.com/events/mtb-vattern-2027/"
   },
   {
    "name": "Björn Borg Helsinki Half Marathon",
@@ -2122,6 +2167,36 @@
    "amble_page": "https://amblecoach.com/events/bjorn-borg-helsinki-half-marathon-2027/"
   },
   {
+   "name": "Halvvättern 150 km",
+   "sport": "cycling",
+   "start_date": "2027-06-12",
+   "end_date": "2027-06-12",
+   "city": "Motala",
+   "county": "Östergötlands län",
+   "country": "SE",
+   "distances": "150 km",
+   "longest_km": 150,
+   "official_url": "https://www.vatternrundan.se/sv/lopp/halvvattern-150km",
+   "date_checked": "2026-11-23",
+   "date_confidence": "verified",
+   "amble_page": "https://amblecoach.com/events/halvvattern-150-km-2027/"
+  },
+  {
+   "name": "Tjejvättern 100 km",
+   "sport": "cycling",
+   "start_date": "2027-06-12",
+   "end_date": "2027-06-12",
+   "city": "Motala",
+   "county": "Östergötlands län",
+   "country": "SE",
+   "distances": "100 km",
+   "longest_km": 100,
+   "official_url": "https://www.vatternrundan.se/sv/lopp/tjejvattern-100km",
+   "date_checked": "2026-11-23",
+   "date_confidence": "verified",
+   "amble_page": "https://amblecoach.com/events/tjejvattern-100-km-2027/"
+  },
+  {
    "name": "Vätternrundan 100 km",
    "sport": "cycling",
    "start_date": "2027-06-12",
@@ -2132,7 +2207,7 @@
    "distances": "100 km",
    "longest_km": 100,
    "official_url": "https://www.vatternrundan.se/sv/lopp/vatternrundan-100km",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vatternrundan-100-km-2027/"
   },
@@ -2152,6 +2227,21 @@
    "amble_page": "https://amblecoach.com/events/ironman-kaernten-klagenfurt-2027/"
   },
   {
+   "name": "Minivättern",
+   "sport": "cycling",
+   "start_date": "2027-06-13",
+   "end_date": "2027-06-13",
+   "city": "Motala",
+   "county": "Östergötlands län",
+   "country": "SE",
+   "distances": "1,3 km; 2,8 km",
+   "longest_km": 2.8,
+   "official_url": "https://www.vatternrundan.se/sv/lopp/minivattern",
+   "date_checked": "2026-11-23",
+   "date_confidence": "verified",
+   "amble_page": "https://amblecoach.com/events/minivattern-2027/"
+  },
+  {
    "name": "Blodomloppet Visby",
    "sport": "running",
    "start_date": "2027-06-15",
@@ -2162,7 +2252,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/visby/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-visby-2027/"
   },
@@ -2177,7 +2267,7 @@
    "distances": "315 km",
    "longest_km": 315,
    "official_url": "https://www.vatternrundan.se/sv/lopp/vatternrundan-315km",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vatternrundan-315-km-2027/"
   },
@@ -2192,7 +2282,7 @@
    "distances": "Half marathon; 10 km",
    "longest_km": 21.1,
    "official_url": "https://runmalmo.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/run-malmo-2027/"
   },
@@ -2207,7 +2297,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://tjejmilen.se/tjejmilen-10k-salen/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/tjejmilen-salen-2027/"
   },
@@ -2324,10 +2414,10 @@
    "city": "Oskarshamn",
    "county": "Kalmar län",
    "country": "SE",
-   "distances": "",
+   "distances": "Sprint; Standard",
    "longest_km": "",
    "official_url": "https://mittlopp.se/anm/havslatt2027",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/havslatts-triathlon-2027/"
   },
@@ -2357,7 +2447,7 @@
    "distances": "Olympic distance",
    "longest_km": "",
    "official_url": "https://vansbrosimningen.se/vara-lopp/vansbro-triathlon-olympisk-distans/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vansbro-triathlon-2027/"
   },
@@ -2507,22 +2597,22 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.kalmarswimrun.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/kalmar-swimrun-2027/"
   },
   {
-   "name": "Vxo Tri",
+   "name": "VXO TRI",
    "sport": "triathlon",
    "start_date": "2027-07-17",
    "end_date": "2027-07-17",
    "city": "Växjö",
    "county": "Kronobergs län",
    "country": "SE",
-   "distances": "",
+   "distances": "Middle distance",
    "longest_km": "",
    "official_url": "https://mittlopp.se/anm/VXOTRI",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vxo-tri-2027/"
   },
@@ -2552,7 +2642,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://www.falkenbergsstadslopp.se/loparinformation/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/falkenbergs-stadslopp-2027/"
   },
@@ -2582,7 +2672,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.backamoocr.com/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/backamo-ocr-2027/"
   },
@@ -2639,10 +2729,10 @@
    "city": "Stockholm",
    "county": "Stockholms län",
    "country": "SE",
-   "distances": "",
+   "distances": "Sprint; Standard",
    "longest_km": "",
    "official_url": "https://mittlopp.se/anm/sthlm2027",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/sthlm-triathlon-2027/"
   },
@@ -2657,7 +2747,7 @@
    "distances": "30 km",
    "longest_km": 30,
    "official_url": "https://vasaloppet.se/cykel/cykelvasan-30/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/cykelvasan-30-2027/"
   },
@@ -2672,7 +2762,7 @@
    "distances": "45 km",
    "longest_km": 45,
    "official_url": "https://vasaloppet.se/cykel/cykelvasan-45/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/cykelvasan-45-2027/"
   },
@@ -2687,7 +2777,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://vasaloppet.se/cykel/cykelvasan-oppet-spar/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/cykelvasan-oppet-spar-2027/"
   },
@@ -2702,7 +2792,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://vasaloppet.se/cykel/ungdomscykelvasan/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/ungdomscykelvasan-2027/"
   },
@@ -2717,7 +2807,7 @@
    "distances": "Marathon; Half marathon; 10 km; 5 km",
    "longest_km": 42.2,
    "official_url": "https://www.6sjoar.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/6-sjoar-2027/"
   },
@@ -2732,7 +2822,7 @@
    "distances": "90 km",
    "longest_km": 90,
    "official_url": "https://vasaloppet.se/cykel/cykelvasan-90/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/cykelvasan-90-2027/"
   },
@@ -2747,7 +2837,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://midnattsloppet.com/midnattsloppet-stockholm/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/midnattsloppet-stockholm-2027/"
   },
@@ -2777,7 +2867,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/jonkoping/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-jonkoping-2027/"
   },
@@ -2792,7 +2882,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://vasaloppet.se/lopning/funkisvasan/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/funkisvasan-2027/"
   },
@@ -2807,7 +2897,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://vasaloppet.se/lopning/trailvasan-10/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/trailvasan-10-2027/"
   },
@@ -2822,7 +2912,7 @@
    "distances": "Half marathon",
    "longest_km": 21.1,
    "official_url": "https://stockholmhalfmarathon.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/adidas-stockholm-halvmarathon-2027/"
   },
@@ -2852,7 +2942,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://midnattsloppet.com/midnattsloppet-goteborg/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/midnattsloppet-goteborg-2027/"
   },
@@ -2882,7 +2972,7 @@
    "distances": "Half marathon",
    "longest_km": 21.1,
    "official_url": "http://sandviken21k.se",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/sandviken-halvmaraton-2027/"
   },
@@ -2927,7 +3017,7 @@
    "distances": "30 km",
    "longest_km": 30,
    "official_url": "https://vasaloppet.se/lopning/trailvasan-30/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/trailvasan-30-2027/"
   },
@@ -2942,7 +3032,7 @@
    "distances": "45 km",
    "longest_km": 45,
    "official_url": "https://vasaloppet.se/lopning/ultravasan-45/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/ultravasan-45-2027/"
   },
@@ -2957,7 +3047,7 @@
    "distances": "90 km",
    "longest_km": 90,
    "official_url": "https://vasaloppet.se/lopning/ultravasan-90/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/ultravasan-90-2027/"
   },
@@ -2972,7 +3062,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://vasaloppet.se/lopning/vasastafetten-lopning/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/vasastafetten-2027/"
   },
@@ -3032,7 +3122,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/ostersund/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-ostersund-2027/"
   },
@@ -3047,7 +3137,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/timra-sundsvall/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-sundsvall-2027/"
   },
@@ -3062,7 +3152,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/vasteras/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-vasteras-2027/"
   },
@@ -3077,7 +3167,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/karlstad/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-karlstad-2027/"
   },
@@ -3107,7 +3197,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://midnattsloppet.com/midnattsloppet-malmo/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/midnattsloppet-malmo-2027/"
   },
@@ -3119,10 +3209,10 @@
    "city": "Sala",
    "county": "Västmanlands län",
    "country": "SE",
-   "distances": "",
+   "distances": "Sprint; Middle distance",
    "longest_km": "",
    "official_url": "https://mittlopp.se/anm/sala-silverman-2027",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/sala-silverman-2027/"
   },
@@ -3212,7 +3302,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/boras/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-boras-2027/"
   },
@@ -3227,7 +3317,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/halmstad/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-halmstad-2027/"
   },
@@ -3242,7 +3332,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/vaxjo/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-vaxjo-2027/"
   },
@@ -3257,7 +3347,7 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/kalmar/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-kalmar-2027/"
   },
@@ -3287,7 +3377,7 @@
    "distances": "Half marathon",
    "longest_km": 21.1,
    "official_url": "https://hbghalf.se",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/hoka-helsingborg-half-marathon-2027/"
   },
@@ -3332,7 +3422,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://tjejmilen.se/tjejmilen-10k-stockholm/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/tjejmilen-stockholm-2027/"
   },
@@ -3377,9 +3467,24 @@
    "distances": "5 km; 10 km",
    "longest_km": 10,
    "official_url": "https://blodomloppet.se/vara-lopp/eskilstuna/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/blodomloppet-eskilstuna-2027/"
+  },
+  {
+   "name": "Vätternrundan Gravel",
+   "sport": "cycling",
+   "start_date": "2027-09-11",
+   "end_date": "2027-09-11",
+   "city": "Motala",
+   "county": "Östergötlands län",
+   "country": "SE",
+   "distances": "120 km",
+   "longest_km": 120,
+   "official_url": "https://www.vatternrundan.se/sv/lopp/gravel",
+   "date_checked": "2026-11-23",
+   "date_confidence": "verified",
+   "amble_page": "https://amblecoach.com/events/vatternrundan-gravel-2027/"
   },
   {
    "name": "IRONMAN 70.3 Erkner",
@@ -3497,7 +3602,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.toughest.se/en/obstacle-courses/gothenburg/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/toughest-goteborg-2027/"
   },
@@ -3587,7 +3692,7 @@
    "distances": "10 km",
    "longest_km": 10,
    "official_url": "https://www.hasselbyloppet.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/hasselbyloppet-2027/"
   },
@@ -3647,7 +3752,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.astadsloppet.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/a-stadsloppet-2027/"
   },
@@ -3692,7 +3797,7 @@
    "distances": "Half marathon; Marathon",
    "longest_km": 42.2,
    "official_url": "https://www.uppsalamarathon.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/uppsala-marathon-inkl-dm-i-marathon-2027/"
   },
@@ -3722,7 +3827,7 @@
    "distances": "Half marathon; Marathon",
    "longest_km": 42.2,
    "official_url": "https://www.tabyhalvmarathon.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "likely",
    "amble_page": "https://amblecoach.com/events/taby-halvmarathon-2027/"
   },
@@ -3737,7 +3842,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.styrkelyft.se/event/sm-klassisk-styrkelyft/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/sm-klassisk-styrkelyft-2027/"
   },
@@ -3857,7 +3962,7 @@
    "distances": "10 km; Half marathon; Marathon",
    "longest_km": 42.2,
    "official_url": "https://hostrusket.se/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/hostrusket-2027/"
   },
@@ -3887,7 +3992,7 @@
    "distances": "",
    "longest_km": "",
    "official_url": "https://www.styrkelyft.se/event/lag-sm-klassisk-styrkelyft-bankpress-2/",
-   "date_checked": "2026-11-12",
+   "date_checked": "2026-11-23",
    "date_confidence": "verified",
    "amble_page": "https://amblecoach.com/events/lag-sm-klassisk-styrkelyft-bankpress-2027/"
   }

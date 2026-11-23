@@ -1,6 +1,6 @@
 # Race calendar 2027 (Sweden, the Nordics and big races abroad)
 
-259 races with a fixed date in 2027: running, trail, skiing, cycling, swimming, triathlon, HYROX and obstacle races.
+266 races with a fixed date in 2027: running, trail, skiing, cycling, swimming, triathlon, HYROX and obstacle races.
 Most are in Sweden; the rest are Nordic races and large races abroad that Swedes travel to.
 
 Each row has the race name, sport, dates, city, Swedish county, country, distances, the longest distance in km,

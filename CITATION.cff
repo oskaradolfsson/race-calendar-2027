@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Race calendar 2027: Sweden, the Nordics and major races abroad"
+authors:
+  - family-names: Adolfsson
+    given-names: Oskar
+    affiliation: Amble
+license: CC-BY-4.0
+url: "https://amblecoach.com/data/race-calendar-2027/"
+repository-code: "https://github.com/oskaradolfsson/race-calendar-2027"
+keywords:
+  - race calendar
+  - running
+  - cross-country skiing
+  - triathlon
+  - Sweden
+  - sports events
+  - 2027
