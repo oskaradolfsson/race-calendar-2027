@@ -12,21 +12,20 @@ the organiser's official page, the date the details were checked against that pa
 - `data/race-calendar-2027.csv` (UTF-8, comma separated)
 - `data/race-calendar-2027.json`
 
-Charts and counts from this data (busiest weekends, races per month and county, when to start training):
-**https://amblecoach.com/data/race-calendar-2027/** (Swedish: https://amblecoach.com/sv/data/loppkalendern-2027/)
+Race dates, cutoffs and training plans: **https://amble.coach/races/**
 
 ## Licence
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it for anything, including commercially. Credit:
 
-> Amble race calendar 2027 (amblecoach.com)
+> Amble race calendar 2027 (amble.coach)
 
-with a link to https://amblecoach.com/data/race-calendar-2027/.
+with a link to https://amble.coach/races/.
 
 Always check the organiser's page before you sign up or publish a date: races move.
 The data is refreshed when the site is rebuilt. Corrections: open an issue.
 
-Made by [Amble](https://amblecoach.com), an AI fitness coach that builds your training weeks back from race day.
+Made by [Amble](https://amble.coach), an AI fitness coach that builds your training weeks back from race day.
 
 ## Cite
 
