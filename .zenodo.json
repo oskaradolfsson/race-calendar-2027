@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "Race calendar 2027: Sweden, the Nordics and major races abroad",
-  "description": "<p>Dates, places, sports and distances for 266 races in 2027 (running, trail, cross-country skiing, cycling, swimming, triathlon, HYROX and obstacle races), mostly in Sweden. Each row links to the organiser's official page and records the date the details were checked against it.</p><p>Charts and counts from this data: <a href=\"https://amble.coach/races/">amble.coach/data/race-calendar-2027</a>.</p>",
+  "description": "<p>Dates, places, sports and distances for 266 races in 2027 (running, trail, cross-country skiing, cycling, swimming, triathlon, HYROX and obstacle races), mostly in Sweden. Each row links to the organiser's official page and records the date the details were checked against it.</p><p>Charts and counts from this data: <a href=\"https://amble.coach/races/\">amble.coach/data/race-calendar-2027</a>.</p>",
   "creators": [
     {
       "name": "Adolfsson, Oskar",
@@ -22,12 +22,6 @@
   "related_identifiers": [
     {
       "identifier": "https://amble.coach/races/",
-      "relation": "isSupplementTo",
-      "scheme": "url",
-      "resource_type": "other"
-    },
-    {
-      "identifier": "https://amble.coach",
       "relation": "isSupplementTo",
       "scheme": "url",
       "resource_type": "other"
